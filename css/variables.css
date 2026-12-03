@@ -1,0 +1,9 @@
+/* Paleta da Dra. Patrícia: preto e dourado da logo do consultório */
+:root {
+  --brand: #2b2723; --brand-strong: #1f1c19; --brand-deep: #161412; --gold: #e6d3ae; --accent: #b8955a; --wine: #100e0d; --wine-deep: #0a0908;
+  --bg-1: #faf9f7; --bg-2: #f3f1ec; --bg-3: #e7e2d8; --bg-4: #1f1c19; --bg-5: #1b1816; --bg-6: #161412; --bg-7: #0f0d0c;
+  --text: #1d1a17; --text-muted: #56504a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #e4ddd1; --line: #e8e3da;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
